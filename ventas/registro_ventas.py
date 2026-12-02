@@ -27,7 +27,7 @@ def mostrar_resumen(cantidad,total,venta_grande):
   print(f"${promedio:,.2f}")
   print("venta de $1000 o más")
   if venta_grande:
-        print("Si")
+        print("Sí")
   else:
         print("No")
 cantidad, total, venta_grande = registrar_ventas()
